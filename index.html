@@ -26,7 +26,7 @@ layout: null
 
     .masthead { background: #142431; color: #fff; }
     .masthead nav, main {
-      width: min(100% - 3rem, 52rem);
+      width: min(100% - 3rem, 60rem);
       margin-inline: auto;
     }
     .masthead nav {
@@ -83,6 +83,34 @@ layout: null
     p strong { color: var(--ink); }
     h1 + p strong { color: inherit; }
 
+    .nav-icon { display: inline-block; margin-inline-end: .35em; opacity: .8; }
+    .nav-link { white-space: nowrap; }
+    h3 + p, ul + p { line-height: 1.5; }
+
+    @media screen and (min-width: 52rem) {
+      main {
+        display: grid;
+        grid-template-columns: minmax(13rem, 1fr) minmax(0, 2.5fr);
+        column-gap: 2.5rem;
+        align-items: start;
+      }
+      main > * { grid-column: 1 / -1; }
+      main > p:has(+ ul) {
+        grid-column: 1;
+        margin: 0;
+        padding-block: .95rem;
+        border-top: 1px solid var(--line);
+        font-size: .925rem;
+      }
+      main > p:has(+ ul) + ul {
+        grid-column: 2;
+        margin: 0;
+        padding-block: .95rem;
+        border-top: 1px solid var(--line);
+      }
+      main > p:has(+ ul) strong { display: inline-block; font-size: 1rem; }
+    }
+
     @media print {
       :root { font-size: 10pt; }
       body { background: #fff; }
@@ -97,13 +125,15 @@ layout: null
 <body>
   <header class="masthead">
     <nav aria-label="Site">
-      <a href="#experience">Experience</a>
-      <a href="https://github.com/andrewflanagan">GitHub</a>
+      <a class="nav-link" href="#experience"><span class="nav-icon" aria-hidden="true">▤</span>Experience</a>
+      <a class="nav-link" href="https://github.com/andrewflanagan">GitHub<span class="nav-icon" aria-hidden="true"> ↗</span></a>
     </nav>
   </header>
   <main>
     {% capture resume %}{% include_relative README.md %}{% endcapture %}
-    {{ resume | replace: ' | ', ' · ' | markdownify }}
+    {% assign headline = '**Software Engineering Leader | Undersea Autonomy & Mission Systems**' %}
+    {% assign styled_headline = '**Software Engineering Leader · Undersea Autonomy & Mission Systems**' %}
+    {{ resume | replace: headline, styled_headline | replace: ' | ', '<br class="role-break">' | markdownify }}
   </main>
 </body>
 </html>
