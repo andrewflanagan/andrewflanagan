@@ -1,115 +1,68 @@
 # Andrew Flanagan
-## Software Engineering Manager
 
-> I'm a software engineering manager with a passion for developing and leading my team to develop functional solutions to complicated problems. Rather than seeing software as its own goal, I see it as one of multiple possible tools to help us create useful systems, solve problems, and better manage and abstract the complexities of our world in ways that allow us to be more human. Software shouldn't get in our way, it should empower us to do and achieve more than we thought possible. The software that I believe is the best is that which works so smoothly and intuitively that we barely notice it exists. As a team, we work best when we communicate, focus, collaborate, and have the freedom to innovate and explore by leveraging our curiousity.
+**Software Engineering Leader | Undersea Autonomy & Mission Systems**
 
-### Education & Affiliations
+I lead a team of roughly 30 engineers building software for autonomous underwater systems. My work spans mission planning and execution, simulation, operator interfaces, and the embedded software that runs on the vehicle. I set technical direction across six programs and lead development of a common autonomy platform so teams can build on one another’s work.
 
-#### Grove City College
-##### B.S. Computer Information Systems, August 1999 - May 2003
- 
+## Experience
 
-### Professional Experience
+### Leidos · Lynnwood, WA
 
-#### Software Engineering Manager
-##### Leidos Corporation, Lynnwood, WA August 2022 - Present
-* Lead a team of 10+ software engineers in the development of autonomous underwater software solutions
-* Mentor, teach, develop, grow, and encourage members of a geographically distributed team
-* Establish light-weight processes to ensure consistency, quality, and collaboration without burdening the team with red tape
-* Build relationships with team members, peers, management, partners, and customers to explore new solutions
-* Responsible for leading 10+ software projects with a total value of $100M+
-* Currently architecting and leading an internal Autonomous Software Framework development effort for underwater vehicles
-  
-#### Senior Software Engineer
-##### Leidos Corporation, Lynnwood, WA March 2016 - August 2022
- 
-* Developed autonomous underwater solutions using a MOSA-compliant architecture.
-* Assisted in the development of requirements, feature plans, detailed designs.
-* Participated in peer reviews for specifications, designs, and code implementation.
-* Developed plans to support proposal work outlining schedules and resources that will be used as well as defining high-level software architecture and support for large-scale projects.
+**Software Engineering Manager** | Aug 2022–Present
 
----
+- Lead a distributed team of roughly 30 engineers through technical leads across six programs. Set engineering priorities, staff programs, and develop leads who own day-to-day technical execution.
+- Lead the architecture and development of a shared autonomy software platform for underwater vehicles. Set direction for mission planning, execution, simulation, and interfaces that programs can build on.
+- Led an internal R&D effort in 2024 to advance the autonomy platform.
+- Work with program, systems, electrical, and mechanical leads to resolve tradeoffs across vehicle software, sensor integration, operator workflows, and test infrastructure.
+- Led software work across more than 10 projects representing over $100M in combined program value.
 
-#### Senior Software Engineer
-##### Leidos Corporation, Lynnwood, WA January 2012 - 2016-03-01
- 
-* Led a team of developers through the software development life cycle employing Agile methodologies.
-* Worked closely with stakeholders to guide the development of requirements.
-* Developed code to extent an existing GIS application with additional analytical processing and rendering.
-* Maintained and provided support for development team resources including a continuous integration server, source control server, wiki server, and project management server.
-* Served as software security lead in developing robust software and meeting ICD 503 government compliance.
+**Senior Software Engineer** | Mar 2016–Aug 2022
 
----
+- Developed software for autonomous underwater systems using a modular open systems approach.
+- Shaped software requirements and architecture, turned them into implementation plans, and reviewed designs and code.
+- Defined software architecture, staffing, and schedules for proposals on large engineering programs.
 
-#### Freelance Developer (Part-Time)
-##### ProTec IT Solutions (owner), Puyallup, WA January 2004 - Present
- 
-* Developed rebate tracking and reporting system for Wright Manufacturing, a small power equipment manufacturer.
-* Provided on-site and remote support for various IT and related technology issues
-* Deployed VPN and custom software systems for multiple small businesses
-* Currently leading development on an open-source, web-based Church Management software called the Steeple Project.
-* Currently developing web applications and operational management software for 4US, a non-profit charity.
+**Senior Software Engineer** | Jan 2012–Mar 2016
 
----
+- Led a software team through requirements, implementation, and delivery. Worked directly with stakeholders and built analytical and rendering features for a geospatial application.
+- Served as software security lead for ICD 503 compliance. Maintained the team’s continuous integration, source control, and project infrastructure.
 
-#### Senior Software Engineer
-##### Science Applications International Corporation, Poulsbo, WA February 2011 - January 2012
- 
-* Designed and developed a production acceptance test environment for testing autonomous underwater vehicles by interfacing with software control systems and hardware monitors and stimulators.
-* Developed web-based command and control system for a system with multiple physical device interfaces.
-* Implemented Active Directory tool for providing PL3 level security solution (separation of roles) with a third-party security tool on a Microsoft Windows 2008 domain.
-* Provided ongoing support for multiple projects involving Linux platform computing and software support.
+### Science Applications International Corporation · Washington
 
----
+**Senior Software Engineer** | Feb 2011–Jan 2012 · Poulsbo
 
-#### Senior Software Engineer
-##### Science Applications International Corporation, Kent, WA October 2008 - February 2011
- 
-* Aided in development of an embedded device to serve web pages across a USB connection with phones running the Symbian operating system.
-* Created custom scripting language to provide lightweight engine for serving dynamic content.
-* Developed Windows application to provide configuration and packaging for deployment of embedded device.
-* Developed an internal, web-based AS9100 approved application for purchasing, inventory tracking, and manufacturing resource planning.
+- Built a production acceptance test environment for autonomous underwater vehicles. Integrated vehicle control software with hardware monitoring and stimulus equipment.
+- Developed a web-based command and control interface for a system with multiple physical devices.
 
----
+**Senior Software Engineer** | Oct 2008–Feb 2011 · Kent
 
-#### Software Engineer
-##### Science Applications International Corporation, Lynnwood, WA July 2005 - October 2008
- 
-* Developed customized configuration and code to increase the functionality of a geospatial GOTS product.
-* Designed modular import mechanism to support real-time importation of multiple data sources into a single database.
-* Integrated monitoring capabilities to support import functions and easily troubleshoot issues.
-* Designed a dynamic web interface for a power monitoring function.
-* Architected a service-oriented architecture to replace a traditional server/client interface
+- Helped build an embedded device that served web applications over USB to Symbian phones. Wrote the scripting engine for dynamic content and built Windows tooling for configuration and deployment.
+- Built an internal purchasing, inventory, and manufacturing planning application used in an AS9100 environment.
 
----
+**Software Engineer** | Jul 2005–Oct 2008 · Lynnwood
 
-#### Technical Engineer
-##### Unisys Corporation, Reston, VA November 2004 - July 2005
- 
-* Analyzed existing network architecture in order to optimize and replicate a mission-critical environment between multiple security levels and backup sites at the Office of Intelligence Policy and Review within the Department of Justice.
-* Supported applications designed to interface with multiple agencies at the same security level while also allowing one-way transfer of data to higher security level systems.
-* Assisted the project manager in developing and maintaining management documentation as well as architectural design diagrams and implementation plans.
-* Configured and installed client and server hardware, network appliances, operating systems, and commercial applications.
-* Conducted testing of a prototype design of the new system in order to ensure timely and reliable stand-up in the production phase.
+- Extended a government geospatial platform and built a modular pipeline that ingested multiple sources into a common database in real time.
+- Designed a service-oriented architecture to replace a client-server interface and built a web interface for power monitoring.
 
----
+### Earlier Experience
 
-#### Software Developer
-##### Computer Sciences Corporation, Vienna, VA January 2004 - October 2004
- 
-* Supported millions of lines of code for a classified Air Force logistics, analysis, and planning tool used worldwide at hundreds of locations.
-* Implemented Tcl/Tk, PL/SQL, Perl, and Java to enhance existing features and plan for a future web-centric release of the program. - Responsible for maintaining detailed documentation of action, communications, and code as our division progressed to become CMMI Level 3 certified.
-* Worked within a dynamic team to analyze problems, make decisions, and ensure a high level of quality.
+**Technical Engineer · Unisys Corporation** | Nov 2004–Jul 2005 · Reston, VA  
+Helped design and test a Department of Justice system spanning multiple security levels and backup sites. Supported interagency data exchange and deployment of the underlying infrastructure.
 
----
+**Software Developer · Computer Sciences Corporation** | Jan–Oct 2004 · Vienna, VA  
+Maintained and extended a classified Air Force logistics and planning application deployed at hundreds of sites worldwide.
 
-#### System Administrator/Web Developer
-##### Computer Sciences Corporation, Vienna, VA August 2002 - January 2004
- 
-* Supported classified and unclassified mission critical servers running a network trouble ticketing system (TMS), a report management system (RMS), and a configuration management system (CMS) locally, at 4 global sites, and at other supporting Network Operation Centers including the Pentagon.
-* Maintained security on all servers in accordance with NSA guidelines, including all operating system and application patches and upgrades.
-* Upgraded outdated technology and base lined servers to conform to an enterprise level migration of the entire support system.
-* Developed web sites and supported interfaces using IIS to allow remote access to TMS as well as reports via Seagate Info.
-* Documented architecture, system configurations, installation manuals, as well as licensing information.
-* Supported and maintained UNIX and Windows systems that provided secure passing of data between classified and unclassified networks.
-* Assisted global sites during disaster recovery situations to ensure the timely restoration of mission critical systems. Traveled to classified sites to provide support for emergency backup servers.
+**System Administrator / Web Developer · Computer Sciences Corporation** | Aug 2002–Jan 2004 · Vienna, VA  
+Supported classified and unclassified network operations systems in the U.S. and overseas. Hardened and upgraded servers, developed web interfaces for operations staff, and supported disaster recovery.
+
+**Founder / Part-Time Developer · ProTec IT Solutions** | Founded 2004 · Puyallup, WA  
+Ran a small IT consulting business alongside my engineering career. Built custom reporting and operations software for manufacturers, small businesses, and nonprofits, and led development of the open-source Steeple Project for church administration. The business has since closed.
+
+## Incubating Ideas
+
+**Timberline Software Forge & Timberline Technical Systems**  
+Two ideas I’m exploring at the intersection of software engineering and autonomy. I’m interested in how small teams can use simulation, open interfaces, and better development tools to get from prototype to field test faster.
+
+## Education
+
+**Grove City College** · B.S., Computer Information Systems, 2003
