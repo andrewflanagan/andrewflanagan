@@ -1,0 +1,109 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Andrew Flanagan, software engineering leader in undersea autonomy and mission systems.">
+  <title>Andrew Flanagan · Software Engineering Leader</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f8f4;
+      --ink: #17232e;
+      --muted: #465765;
+      --accent: #245779;
+      --line: #cbd5dc;
+      font: 100%/1.65 system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    .masthead { background: #142431; color: #fff; }
+    .masthead nav, main {
+      width: min(100% - 3rem, 52rem);
+      margin-inline: auto;
+    }
+    .masthead nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: .5rem 1.5rem;
+      padding-block: .85rem;
+      font-size: .875rem;
+    }
+    .masthead a { color: #e9f4fb; }
+    .masthead a:focus-visible { outline-color: #e9f4fb; }
+
+    main { padding-block: clamp(2.75rem, 8vw, 5.5rem) 4rem; }
+    h1, h2, h3, p, ul { margin: 0; }
+    h1 {
+      font-size: clamp(2.65rem, 8vw, 5rem);
+      font-weight: 780;
+      line-height: 1.02;
+      letter-spacing: -.065em;
+    }
+    h1 + p {
+      margin-top: .85rem;
+      color: var(--accent);
+      font-size: clamp(1rem, 2.5vw, 1.3rem);
+    }
+    h1 + p + p {
+      max-width: 67ch;
+      margin-top: 1.25rem;
+      font-size: 1.1rem;
+    }
+    h2 {
+      margin-block: 3rem 1.25rem;
+      padding-top: .85rem;
+      border-top: 1px solid var(--line);
+      color: var(--accent);
+      font-size: .82rem;
+      font-weight: 750;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h3 {
+      margin-block: 2rem .85rem;
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      line-height: 1.25;
+      letter-spacing: -.025em;
+    }
+    h2 + h3 { margin-top: 0; }
+    p + p, ul + p { margin-top: 1.15rem; }
+    ul { padding-inline-start: 1.3rem; margin-top: .5rem; }
+    li + li { margin-top: .35rem; }
+    li::marker { color: var(--accent); }
+    h3 ~ p { color: var(--muted); }
+    p strong { color: var(--ink); }
+    h1 + p strong { color: inherit; }
+
+    @media print {
+      :root { font-size: 10pt; }
+      body { background: #fff; }
+      .masthead { display: none; }
+      main { width: auto; padding: 0; }
+      h1 { font-size: 30pt; }
+      h2, h3 { break-after: avoid; }
+      li { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <nav aria-label="Site">
+      <a href="#experience">Experience</a>
+      <a href="https://github.com/andrewflanagan">GitHub</a>
+    </nav>
+  </header>
+  <main>
+    {% capture resume %}{% include_relative README.md %}{% endcapture %}
+    {{ resume | replace: ' | ', ' · ' | markdownify }}
+  </main>
+</body>
+</html>
