@@ -12,7 +12,7 @@ I lead a team of roughly 30 engineers building software for autonomous underwate
 
 - Lead a distributed team of roughly 30 engineers through technical leads across six programs. Set engineering priorities, staff programs, and develop leads who own day-to-day technical execution.
 - Lead the architecture and development of a shared autonomy software platform for underwater vehicles. Set direction for mission planning, execution, simulation, and interfaces that programs can build on.
-- Led an internal R&D effort in 2024 to advance the autonomy platform.
+- Led a 2024 R&D effort backed by approximately $1M in internal investment to advance the autonomy platform.
 - Work with program, systems, electrical, and mechanical leads to resolve tradeoffs across vehicle software, sensor integration, operator workflows, and test infrastructure.
 - Led software work across more than 10 projects representing over $100M in combined program value.
 
