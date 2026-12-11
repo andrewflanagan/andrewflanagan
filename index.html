@@ -38,6 +38,21 @@ layout: null
       font-size: .875rem;
     }
     .masthead a { color: #e9f4fb; }
+    .nav-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+    .print-button {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      padding: .3rem .7rem;
+      border: 1px solid #7893a5;
+      border-radius: .3rem;
+      background: transparent;
+      color: #fff;
+      font: inherit;
+      cursor: pointer;
+    }
+    .print-button:hover { background: #263e50; }
+    .print-button:focus-visible { outline: 2px solid #e9f4fb; outline-offset: 4px; }
     .masthead a:focus-visible { outline-color: #e9f4fb; }
 
     main { padding-block: clamp(2.75rem, 8vw, 5.5rem) 4rem; }
@@ -111,14 +126,26 @@ layout: null
       main > p:has(+ ul) strong { display: inline-block; font-size: 1rem; }
     }
 
+    @page { size: letter; margin: .55in .65in; }
+
     @media print {
-      :root { font-size: 10pt; }
-      body { background: #fff; }
+      :root { font-size: 10pt; line-height: 1.35; }
+      body { background: #fff; color: var(--ink); }
       .masthead { display: none; }
-      main { width: auto; padding: 0; }
-      h1 { font-size: 30pt; }
-      h2, h3 { break-after: avoid; }
-      li { break-inside: avoid; }
+      main { display: block; width: auto; margin: 0; padding: 0; }
+      h1 { font-size: 29pt; letter-spacing: -.045em; }
+      h1 + p { font-size: 12pt; margin-top: .35rem; }
+      h1 + p + p { max-width: none; font-size: 10.5pt; margin-top: .65rem; }
+      h2 { margin-block: 1.2rem .5rem; padding-top: .4rem; font-size: 9pt; }
+      h3 { margin-block: .85rem .35rem; font-size: 13pt; }
+      p + p, ul + p { margin-top: .6rem; }
+      ul { margin-top: .25rem; padding-inline-start: 1.15rem; }
+      li + li { margin-top: .16rem; }
+      h2, h3, p:has(+ ul) { break-after: avoid; }
+      p, li { break-inside: avoid; orphans: 2; widows: 2; }
+      .role-break { display: none; }
+      p strong { margin-inline-end: .45em; }
+      h1 + p strong { margin-inline-end: 0; }
     }
   </style>
 </head>
@@ -126,7 +153,12 @@ layout: null
   <header class="masthead">
     <nav aria-label="Site">
       <a class="nav-link" href="#experience"><span class="nav-icon" aria-hidden="true">▤</span>Experience</a>
-      <a class="nav-link" href="https://github.com/andrewflanagan">GitHub<span class="nav-icon" aria-hidden="true"> ↗</span></a>
+      <div class="nav-actions">
+        <a class="nav-link" href="https://github.com/andrewflanagan">GitHub<span class="nav-icon" aria-hidden="true"> ↗</span></a>
+        <button class="print-button" type="button" id="export-pdf" aria-label="Export as PDF using the print dialog">
+          <span aria-hidden="true">⇩</span> Export as PDF
+        </button>
+      </div>
     </nav>
   </header>
   <main>
@@ -135,5 +167,8 @@ layout: null
     {% assign styled_headline = '**Software Engineering Leader · Undersea Autonomy & Mission Systems**' %}
     {{ resume | replace: headline, styled_headline | replace: ' | ', '<br class="role-break">' | markdownify }}
   </main>
+  <script>
+    document.getElementById('export-pdf').addEventListener('click', () => window.print());
+  </script>
 </body>
 </html>
